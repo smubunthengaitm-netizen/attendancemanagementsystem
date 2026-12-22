@@ -1,0 +1,10 @@
+[
+  {
+    "id": "shift-general",
+    "name": "General shift",
+    "startTime": "09:30",
+    "endTime": "18:30",
+    "cutoffTime": "00:00",
+    "description": "This is general shift"
+  }
+]
