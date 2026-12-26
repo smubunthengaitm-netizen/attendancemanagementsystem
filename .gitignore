@@ -4,5 +4,7 @@ node_modules/
 !.env.example
 attendance.json
 staff.json
+.company-logo
+.company-logo.*.tmp
 users.json
 .qr-secret
