@@ -1,10 +1,26 @@
 [
   {
     "id": "shift-general",
-    "name": "General shift",
-    "startTime": "09:30",
+    "name": "Shift Morning",
+    "startTime": "06:00",
     "endTime": "18:30",
-    "cutoffTime": "00:00",
-    "description": "This is general shift"
+    "cutoffTime": "07:00",
+    "description": "This is shift for staff morning"
+  },
+  {
+    "name": "Shift Afternoon",
+    "startTime": "11:00",
+    "endTime": "00:00",
+    "cutoffTime": "",
+    "description": "",
+    "id": "1798250065949"
+  },
+  {
+    "name": "Shift Evening",
+    "startTime": "05:00",
+    "endTime": "06:00",
+    "cutoffTime": "",
+    "description": "",
+    "id": "1798250152976"
   }
 ]

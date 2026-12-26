@@ -1,8 +1,10 @@
 [
   {
     "id": "branch-chennai",
-    "name": "Chennai",
-    "address": "Chennai",
-    "circle": "100"
+    "name": "koulencentralhotel",
+    "address": "Sivatha Street, Sangkat Svaydangkum, Siem Reap, Cambodia",
+    "circle": "10",
+    "latitude": "13.356833",
+    "longitude": "103.856024"
   }
 ]

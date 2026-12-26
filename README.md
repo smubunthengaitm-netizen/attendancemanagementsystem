@@ -12,6 +12,10 @@ npm start
 
 Open <http://localhost:3000>.
 
+## Administrator login
+
+Copy `.env.example` to `.env` and set a private username and password. Restart the server, then open <http://localhost:3000/login>. The dashboard and management APIs require the administrator session. Staff QR check-in remains available from the branch tablet. Do not commit `.env`.
+
 ## QR check-in setup
 
 1. Add a branch in the Branch page.

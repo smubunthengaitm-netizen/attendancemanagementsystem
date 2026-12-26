@@ -1,7 +1,62 @@
 [
   {
     "id": "team-cooking",
-    "name": "Cooking",
+    "name": "IT & System",
     "branch": "branch-chennai"
+  },
+  {
+    "name": "HR",
+    "branch": "branch-chennai",
+    "id": "1797960080495"
+  },
+  {
+    "name": "Sale & Marketing",
+    "branch": "branch-chennai",
+    "id": "1797960097804"
+  },
+  {
+    "name": "Housekeeping",
+    "branch": "branch-chennai",
+    "id": "1797960111094"
+  },
+  {
+    "name": "Food & Beverage",
+    "branch": "branch-chennai",
+    "id": "1797963448655"
+  },
+  {
+    "name": "Security",
+    "branch": "branch-chennai",
+    "id": "1797963469869"
+  },
+  {
+    "name": "Engineering",
+    "branch": "branch-chennai",
+    "id": "1797963489544"
+  },
+  {
+    "name": "Front Office",
+    "branch": "branch-chennai",
+    "id": "1797963544860"
+  },
+  {
+    "name": "Executive Office",
+    "branch": "branch-chennai",
+    "id": "1797963564079"
+  },
+  {
+    "name": "Kitchen",
+    "branch": "branch-chennai",
+    "id": "1797963594936"
+  },
+  {
+    "name": "Finance",
+    "branch": "branch-chennai",
+    "id": "1797963606102"
+  },
+  {
+    "name": "Spa",
+    "branch": "branch-chennai",
+    "id": "1797963620139"
   }
 ]
